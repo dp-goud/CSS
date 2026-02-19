@@ -1,0 +1,31 @@
+
+
+body{
+      background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/32c47234-8398-4a4f-a6b5-6803881d38bf/eed3a573-8db7-47ca-a2ce-b511e0350439/IN-en-20240122-popsignuptwoweeks-perspective_alpha_website_large.jpg);  
+   
+}
+ h1{
+    color:white;
+    font-size:50px;  
+    font-family: Arial, Helvetica, sans-serif;
+}
+h2{
+    color:white;
+    font-family: Arial, Helvetica, sans-serif;
+} 
+#text{
+    text-align: center;
+    
+    margin-top: 200px;
+    
+}
+button{
+    background-color: red;
+
+}
+header{
+    word-spacing: 10px;
+}
+#demo1{
+    margin-left: 900px;
+}

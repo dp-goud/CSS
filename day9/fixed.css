@@ -1,0 +1,32 @@
+ol{
+    /* border: 2px solid; */
+    height: 50px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: 20px;
+    text-transform: capitalize;
+    font-weight: solid;
+    color: white;
+    background-color: black;
+    width: 100%;
+    position: fixed;
+    top: 0%;
+    border-radius: 20px;
+    
+}
+section{
+    background-image: url("https://cdn.pixabay.com/photo/2023/12/15/22/37/mountains-8451480_640.jpg");
+    border: 2px solid;
+     height: 600px; 
+     width: auto;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+body{
+    margin: 0%;
+    padding: 0%;
+     box-sizing: border-box; 
+}

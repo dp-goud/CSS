@@ -1,0 +1,32 @@
+#demo1{
+    border: 2px solid;
+    height: 200px;
+    width: 200px;
+    position: static;
+    color: green;
+
+}
+#demo2{
+    border: 2px solid;
+    height: 200px;
+    width: 200px;
+    color: red;
+    position: relative;
+    top: 150px;
+    left: 150px;
+    bottom: 500px;
+}
+#demo3{
+    border: 2px solid;
+    height: 200px;
+    width: 200px;
+    color: yellow;
+    position: absolute;
+    bottom: 500px;
+    left: 500px;
+}
+#demo4{
+    border: 2px solid;
+    height: 200px;
+    width: 200px;
+}

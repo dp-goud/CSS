@@ -1,0 +1,61 @@
+ /* #demo{
+    height: 200px;
+    width: 200px;
+    border: 2px solid;
+    background-color: green;
+    margin: 80px; */
+    /* transition: height 5s, width 5s; */
+    /* transition-duration: 5s; */
+    /* transition-delay: 5s; */
+    /* transition-property: height, width; */
+    /* transition-timing-function: linear; */
+    /* transition-timing-function: ease; */
+    /* transition-timing-function: ease-in; */
+    /* transition-timing-function: ease-out; */
+    /* transition-timing-function: ease-in-out; */
+
+/* #demo:hover{ */
+    /* height: 600px; */
+    /* width: 600px; */
+    /* background-color: red; */
+     /* transform: translate(400px,400px); 
+     transform: translatex(200px); 
+     transform: translatey(200px); 
+      transform: rotate(70deg); 
+     /transform: rotateX(50deg); 
+      transform: rotatey(50deg); 
+      transform: scale(3,3); 
+      transform: scalex(2); 
+     /transform: scaleY(2); 
+      transform: skew(5deg,9deg); 
+     /transform: skewX(30deg); 
+     /transform: skewY(30deg);  */
+     /* transform: matrix(0.2,2,3,3,5,5); */
+
+#demo{
+    border: 2px solid;
+    height: 100px;
+    width: 100px;
+    background-image: linear-gradient(red,yellow,blue,red);
+    transition-duration: 5s;
+    margin: 100px;
+}
+#demo:hover{
+    transform: rotate(7770deg);
+    border-radius: 100%;
+}
+#demo1{
+    
+    height: 200px;
+    width: 200px;
+    border-radius: 100%;
+    transition-duration: 5s;
+    transform: rotate(7770deg);
+    margin: 100px;
+}
+#demo1:hover{
+    /* transform: rotatex(7770deg); */
+    /* transform: rotateY(7770deg); */
+    border-radius: 100%;
+    transform: translateX(650px);
+}

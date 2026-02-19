@@ -1,0 +1,24 @@
+#demo{
+  background-color: aqua;
+
+}
+#demo1{
+    background-color: aquamarine;
+}
+.demo2{
+    background-color: gainsboro;
+}
+#demo3{
+    background-color: bisque;
+    
+}
+div{
+text-align: center;
+
+}
+#demo,#demo1,#demo3,.demo2{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+*{
+    background-color: darkkhaki;
+}

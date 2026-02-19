@@ -1,0 +1,50 @@
+#demo1{
+    border: 2px solid;
+    height: 200px;
+    /* background-image: linear-gradient(crimson,red,blue,yellow); */
+    /* background-image: linear-gradient(to left,orange,blue,green); */
+    /* background-image: linear-gradient(to right,skyblue,lightyellow,gold); */
+    background-image: linear-gradient(to top, purple,white,blue);
+}
+#demo2{
+    border: 2px solid;
+    height: 200px;
+    background-image: radial-gradient(brown,white,yellow);
+}
+#demo3{
+    border: 2px solid;
+    height: 200px;
+    width: 300px;
+    background-image: radial-gradient(circle,gold,white,blue);
+}
+#demo4{
+    border: 2px solid;
+    height: 200px;
+    width: 300px;
+    background-image: radial-gradient(circle farthest-side at 60% 60% , gold, white,blue);
+}
+#demo5{
+    border: 2px solid;
+    /* height: 200px; */
+    height: 200px;
+    width: 300px;
+    background-image: radial-gradient(circle closest-side at 60% 60% , gold, white,blue);
+}
+#demo6{
+    border: 2px solid;
+    height: 200px;
+    width: 300px;
+    background-image: radial-gradient(circle farthest-corner at 60% 60% , gold, white,blue);
+}
+#demo7{
+    border: 2px solid;
+    height: 200px;
+    width: 300px;
+    background-image: radial-gradient(circle closest-corner at 60% 60% , gold, white,blue);
+}
+#demo8{
+    border: 2px solid;
+    height: 200px;
+    width: 300px;
+    background-image: conic-gradient(gold,white,blue);
+}

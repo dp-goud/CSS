@@ -1,0 +1,43 @@
+
+/*a :link(link state)*/
+#demo:link{
+    color: rgb(0, 255, 76);
+    background-color: yellow;
+}
+/* :active(active state)*/
+#demo:active{
+    color: white;
+    background-color: black;
+}
+/* :visited(visited state)*/
+#demo:visited{
+    color: crimson;
+    background-color: rgb(0, 0, 255);
+}
+input:focus{
+    background-color: aquamarine;
+}
+input[type="email"]:focus{
+    color: blue;
+    background-color: antiquewhite;
+}
+input[type="checkbox"]:checked{
+    color: green;
+    accent-color: beige;
+}
+input[type="radio"]:checked{
+    accent-color:  blueviolet;
+}
+button:hover{
+    background-color: yellow;
+}
+div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid;
+}
+div:hover{
+    border-radius: 100%;
+    transition-duration: 5s;
+    background-color: brown;
+}

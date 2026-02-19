@@ -1,0 +1,43 @@
+#demo{
+    height: 100px;
+    width: 100px;
+    z-index: -1;
+    position: absolute;
+    top: 10px;
+}
+#demo1{
+    height: 300px;
+    width: 300px;
+
+}
+#demo2{
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    left: 30px;
+    top: 200px;
+    opacity: 0.3;
+    /* z-index: -10; */
+}
+p:hover{
+    opacity: 0.3;
+}
+#demo4
+{
+    height: 400px;
+    width: 400px;
+}
+#demo5{
+    height: 400px;
+    width: 400px;
+    /* filter: blur(20px); */
+    /* filter: brightness(50%); */
+    /* filter: contrast(50%); */
+    /* filter: drop-shadow(10px 10px 5px red); */
+    /* filter: grayscale(60%); */
+    /* filter: hue-rotate(90deg); */
+    /* filter: invert(90%); */
+    /* filter: opacity(10%); */
+    /* filter: saturate(50%); */
+     filter: sepia(90%);
+}

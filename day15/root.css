@@ -1,0 +1,22 @@
+:root{
+    --text-color: #fff;
+    --bg-color: #000;
+    --font-size: 25px;
+
+}
+h1{
+    border: 2px solid;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    font-size: var(--font-size);
+}
+div{
+    border: 2px solid;
+    height: 150px;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}
+p{
+    color: var(--text-color);
+    background-color: var(--bg-color);
+}

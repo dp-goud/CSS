@@ -1,0 +1,42 @@
+*{
+    margin: 0%;
+    padding:0% ;
+    box-sizing: border-box;
+}
+div{
+     border: 2px solid;
+    height: 100px;
+    background-color: black;
+}
+button{
+    padding: 25px;
+    text-transform: capitalize;
+    font-size: 15px;
+    border-radius: 10px;
+    border-color: transparent;
+    color: white;
+    background-color: black;
+    /* padding-bottom: 3px; */
+}
+img{
+ height: 60px;
+ margin-left: 10px;
+ fill: azure;
+}
+section aside{
+    /* border: 2px solid; */
+    width: 700px;
+    margin-left: 210px;
+    margin-top: -50px;
+}
+#section1{
+    /* border: 2px solid; */
+    width: 300px;
+    margin-left: 650px;
+    margin-top: -70px;
+}
+select{
+    color: white;
+    background-color: black;
+}
+

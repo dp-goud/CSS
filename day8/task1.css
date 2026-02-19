@@ -1,0 +1,26 @@
+body{
+     background-image: url(https://www.epam.com/content/dam/epam/whitepapers/a-call-to-action-for-generative-ai/a_call_to_action_for_generative_ai_cs_4.jpg); 
+}
+nav{
+    text-overflow: clip;
+    text-align: center;
+      border: 2px solid;
+    font-size:20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    
+    
+}
+div{
+    /* border: 2px solid; */
+    height: 50px;
+}
+#epam{
+   color: white;
+   margin-left: 100px;
+   margin-top: 200px;
+   font-size: 30px;
+}
+button{
+    border-radius: 20px;
+}

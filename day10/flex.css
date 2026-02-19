@@ -1,0 +1,25 @@
+ol{
+    border: 2px solid;
+    list-style: none;
+    padding: 0%;
+    /* display: flex; */
+    display: inline-flex ;
+    width: 50%;
+    /* display: block; */
+    /* display: none; */
+    /* visibility: hidden;
+    visibility: visible;
+    display: inline; */
+}
+ section{
+   display: flex;
+}
+div{
+    border: 2px solid;
+    height: 200px;
+     flex: 1;  
+}
+li{
+    border: 2px solid;
+    flex: 1;
+}

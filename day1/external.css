@@ -1,0 +1,5 @@
+@import url(./external1.css);
+#demo{
+    color: gold;
+    background-color: blue;
+}

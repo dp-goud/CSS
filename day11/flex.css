@@ -1,0 +1,27 @@
+#demo{
+    border: 2px solid;
+    list-style: none;
+    padding: 0%;
+    display: flex;
+    /* flex-direction: row; */
+    /* flex-direction: row-reverse; */
+    /* flex-direction: column; */
+     /* flex-direction: column-reverse; */
+     /* align-items: center; */
+     height: 400px;
+     width: 400px;
+     /* flex-wrap: nowrap; */
+      flex-wrap: wrap; 
+     /* flex-wrap: wrap-reverse; */
+     /* align-content: center; */
+     /* align-content: end; */
+     align-content: flex-start;
+
+}
+#demo li{
+    border: 2px solid red;
+    height: 30px;
+    width: 80px;
+    padding: 5px 5px;
+    margin: 5px;
+}

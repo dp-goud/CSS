@@ -1,0 +1,49 @@
+#demo{
+    margin-left:20px;
+    /* border: 2px solid; */
+    height: 50px;
+}
+#demo1{
+    margin-left: 1100px;
+    font-size: large;
+    /* border: 2px solid; */
+    margin-top: -40px;
+}
+#demo2{
+    text-align: center;
+    font-size:20px;
+    padding-top:150px ;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+
+}
+#me{
+    font-size: 20px;
+    color: white;
+}
+#ma{
+    color: white;
+}
+input{
+    height: 50px;
+    width: 500px;
+    fill-opacity: 0%;
+    color: inherit;
+     /* background-color:black 1px;  */
+}
+#ha{
+    height: 50px;
+    background-color: red;
+    width: 140px;
+    color: white;
+
+}
+button{
+    background-color: red;
+    color: wheat;
+    width: 80px;
+    height: 30px;
+}
+body{
+    background-image: url(https://assets.nflxext.com/ffe/siteui/vlv3/32c47234-8398-4a4f-a6b5-6803881d38bf/eed3a573-8db7-47ca-a2ce-b511e0350439/IN-en-20240122-popsignuptwoweeks-perspective_alpha_website_large.jpg);
+}
